@@ -1,0 +1,53 @@
+[
+  {
+    "announcements": {
+      "oai/apps/hasDismissedAG8PqS2q": "2024-06-26T03:06:04.743454",
+      "oai/apps/hasDismissedCanvasContextualOnboarding": "2025-06-04T11:52:55.851697+00:00",
+      "oai/apps/hasDismissedUseSidekick": "2024-10-14T16:39:17.802372+00:00",
+      "oai/apps/hasSeenAdvancedVoice/2024-09-24": "2024-12-19T13:45:14.127056+00:00",
+      "oai/apps/hasSeenAdvancedVoiceOnMobile/2024-09-26": "2024-10-14T16:39:15.779013+00:00",
+      "oai/apps/hasSeenAdvancedVoiceRealWebNuxTooltip": "2024-12-06T01:51:05.817990+00:00",
+      "oai/apps/hasSeenAutoSwitchNux": "2025-12-01T12:52:14.489835+00:00",
+      "oai/apps/hasSeenBurritoNux": "2025-08-14T13:25:43.921684+00:00",
+      "oai/apps/hasSeenCanvasCodeExecutionNux": "2025-06-02T18:54:48.531975+00:00",
+      "oai/apps/hasSeenCanvasShareButtonNux": "2025-02-19T18:35:21.567145+00:00",
+      "oai/apps/hasSeenCodexAppHomeBanner": "2026-04-17T10:55:49.197343+00:00",
+      "oai/apps/hasSeenComposerCaterpillarButtonTooltip": "2025-05-02T10:45:26.716329+00:00",
+      "oai/apps/hasSeenComposerSearchButtonTooltip": "2024-12-18T11:55:27.270745+00:00",
+      "oai/apps/hasSeenComposerSystemHintButtonTooltip": "2024-12-11T08:23:48.883387+00:00",
+      "oai/apps/hasSeenContextConnectorTooltip": "2024-06-26T03:06:07.894101",
+      "oai/apps/hasSeenDalleEditingOnboarding": "2025-03-31T13:33:06.891213+00:00",
+      "oai/apps/hasSeenExistingUserPersonalityOnboarding": "2025-12-11T16:21:59.302802+00:00",
+      "oai/apps/hasSeenExploreGPTsNewNux": "2024-06-26T03:06:06.139024",
+      "oai/apps/hasSeenGptVisionAnnouncement/2023-09-18": "2025-03-31T12:51:17.789144+00:00",
+      "oai/apps/hasSeenGroupChatOnboardingTooltip": "2026-01-19T15:33:38.173747+00:00",
+      "oai/apps/hasSeenImage2026RevampNux": "2026-04-22T10:03:41.654144+00:00",
+      "oai/apps/hasSeenMemoryOnboarding": "2024-06-26T03:06:02.460668",
+      "oai/apps/hasSeenMemoryUpdatedTooltip": "2025-06-14T19:16:21.775407+00:00",
+      "oai/apps/hasSeenMoonshineNuxV2": "2025-06-13T21:19:29.329953+00:00",
+      "oai/apps/hasSeenOnboarding": "2024-02-25T13:24:34.941302",
+      "oai/apps/hasSeenPhoenixFreeNux": "2025-05-01T13:22:18.875323+00:00",
+      "oai/apps/hasSeenPlusOrBusinessFreeTrial": "2025-10-19T18:23:07.392333+00:00",
+      "oai/apps/hasSeenSearchTooltip": "2025-03-20T17:28:59.303022+00:00",
+      "oai/apps/hasSeenThinkInComposer": "2025-02-11T13:01:24.289079+00:00",
+      "oai/apps/hasSeenWebComposerStraw": "2024-12-13T13:16:38.910863+00:00",
+      "oai/apps/hasSeenWhamCodexAppAnnouncement": "2026-04-17T10:55:49.227357+00:00",
+      "oai/apps/hasSeenWritingInlineEditCaretNux": "2026-01-22T19:16:36.077165+00:00",
+      "oai/apps/hasSeenWritingInlineEditNux": "2026-01-22T19:50:20.930799+00:00"
+    },
+    "beta_settings": {},
+    "habitat_object_version": 36317078,
+    "settings": {
+      "first_party_project_pins_unmigrated": true,
+      "moonshine": true,
+      "project_pins_backfilled": true,
+      "show_expanded_code_view": false,
+      "sunshine": true,
+      "training_allowed": true,
+      "voice_background_enabled": true,
+      "voice_name": "glimmer",
+      "voice_training_allowed": false
+    },
+    "user_id": "user-tmwYOIbxEg17Qsx3qJcreqGo"
+  }
+]
